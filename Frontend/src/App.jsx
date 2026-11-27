@@ -1,9 +1,14 @@
 import './App.css'
-function App(){
+import Navbar from './Components/Navbar'
+import Login from './Components/Login'
+
+function App() {
   return (
-    <main> 
-      <h1>LiftUp</h1>
-    </main>
+    <>
+      <Navbar />
+      <Login />
+    </>
   )
 }
+
 export default App
